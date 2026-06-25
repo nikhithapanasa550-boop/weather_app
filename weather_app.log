@@ -1,0 +1,14 @@
+2026-06-24 23:11:33,805 - INFO - package: mysql.connector.plugins
+2026-06-24 23:11:33,806 - INFO - plugin_name: caching_sha2_password
+2026-06-24 23:11:33,806 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-24 23:11:40,303 - INFO - User searched for city:Hyderabad
+2026-06-24 23:11:40,686 - INFO - weather data saved successfully for Hyderabad
+2026-06-24 23:32:39,192 - INFO - package: mysql.connector.plugins
+2026-06-24 23:32:39,193 - INFO - plugin_name: caching_sha2_password
+2026-06-24 23:32:39,193 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-24 23:32:44,186 - INFO - User searched for city:Hyderabad
+2026-06-24 23:32:45,276 - INFO - weather data saved successfully for Hyderabad
+2026-06-24 23:59:58,312 - INFO - package: mysql.connector.plugins
+2026-06-24 23:59:58,312 - INFO - plugin_name: caching_sha2_password
+2026-06-24 23:59:58,312 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-25 00:00:03,227 - WARNING - invalid city entered:123
